@@ -4,7 +4,7 @@ Classroom-oriented guide for music teachers. For setup and tech details, see [RE
 
 ## What students practice
 
-Poison Rhythm is an ear-and-eye discrimination game: one **poison** pattern is hidden among decoy measures. Students scan (and optionally listen) to find the match.
+Poison Rhythm is a rhythm game about avoiding a known **poison** rhythm pattern shown in a variety of ways (Grid, Notation and Scroll). Students play every measure except the poison rhythm — and stay silent when it appears.
 
 Skills it targets:
 
@@ -20,7 +20,7 @@ It is not a full notation curriculum. **Grid** mode is a piano-roll view; **Nota
 1. Open the app — a first-visit welcome is Simon Says: play the measures Simon says, skip the one he didn’t (labeled **Poison Rhythm**). **Don’t show again** is checked by default so the welcome will not return; uncheck it if you want it next time. Replay it anytime from **Settings → Mode → Welcome Tutorial**. A round is already generated behind it.
 2. Set **Difficulty** (1–5) from the title **About** modal (click the Poison Rhythm title) or **Settings → Mode**; open the **i** control for level plain-language help.
 3. Set **subdivision** in the header ShowNotes control (or Settings → Mode) to 1/4, 1/8 or 1/16 to match what students are ready to see and hear.
-4. Point to the **Poison Rhythm** box so everyone knows the target pattern.
+4. Point to the **Poison Rhythm** box so everyone knows the pattern to avoid.
 5. Use **Prev / Next** to walk measures together, or **Play** so the class hears them (count-in beats appear on the Play control when count-in is on). The first-measure left control starts Play after a short cancelable countdown; the last-measure right control offers **New**, **Reuse** (same poison, new measures) or **Play**.
 6. Click **New** for a fresh poison and set of measures, or **Reuse** to keep the same poison and regenerate decoys.
 
@@ -43,15 +43,15 @@ Open the About modal from the **Poison Rhythm** header title or the Mode icon be
 
 | Mode | Use when… |
 |------|-----------|
-| **Poison Rhythm** (default) | You want a poison target among decoys; playback stops when the poison measure is reached and “That’s the Poison!” appears over a poison bottle that explodes into a Dominant splat, then clears (~1.8s). Endless / continuous skips it. System reduced-motion shows the bottle without the burst. |
-| **Bucket Drumming** | You want endless practice without a poison target (good for groove / sticking-focused work). Endless is forced on. |
+| **Poison Rhythm** (default) | You want a known poison rhythm to avoid among decoys; playback stops when the poison measure is reached and “That’s the Poison!” appears over a poison bottle that explodes into a Dominant splat, then clears (~1.8s). Endless / continuous skips it. System reduced-motion shows the bottle without the burst. |
+| **Bucket Drumming** | You want endless practice without a poison rhythm to avoid (good for groove / sticking-focused work). Endless is forced on. |
 | **Endless** (checkbox under Poison Rhythm mode) | Keep streaming measures without ending the set when poison appears — useful for longer warm-ups. |
 
 ## Poison visibility (Eye toggle)
 
 On the Poison Rhythm section (also **Show Poison?** under **Settings → Mode → Practice**):
 
-- **Visible** — students can see the poison while they search and while measures play.
+- **Visible** — students can see the poison rhythm while measures play.
 - **Hidden during playback** — poison is concealed while playing (memory / recall challenge). Generation still uses a poison when Poison Rhythm mode has poison enabled.
 - Poison can also be turned **off** depending on mode/settings (Bucket Drumming does not use poison).
 
@@ -80,15 +80,15 @@ From the badge on the Poison Rhythm section, or **Settings → Mode → Display*
 
 ## Suggested lesson arcs
 
-**Warm-up (5–8 min)** — Subdivision 1/4 or 1/8, difficulty 1–2, Poison Rhythm mode, poison visible. Class votes which measure matches; confirm with Play.
+**Warm-up (5–8 min)** — Subdivision 1/4 or 1/8, difficulty 1–2, Poison Rhythm mode, poison visible. Class plays along with each measure and freezes when the poison rhythm appears.
 
-**Compare & contrast (10–15 min)** — Subdivision 1/8, difficulty 2–3. Reuse the same poison while regenerating decoys so students practice *discrimination*, not memorizing one set.
+**Compare & contrast (10–15 min)** — Subdivision 1/8, difficulty 2–3. Reuse the same poison while regenerating decoys so students practice avoiding the same known pattern across fresh measure sets.
 
 **Memory challenge** — Same as above, but Eye → hidden during playback. Preview Before on; mute Playback (leave Preview on) so students must internalize the Listening pass.
 
 **Bucket groove** — Bucket Drumming mode, raise difficulty gradually; set tempo from the footer metronome or **Settings → Sound**.
 
-**Notation bridge** — Switch Display Mode to Notation after students can find the poison in Grid; keep subdivision fixed so only the visual language changes.
+**Notation bridge** — Switch Display Mode to Notation after students can avoid the poison rhythm in Grid; keep subdivision fixed so only the visual language changes.
 
 ## Accessibility & projection tips
 

@@ -1,6 +1,7 @@
 {
 	"name": "Poison Rhythm",
 	"short_name": "Poison Rhythm",
+	"description": "A rhythm game about avoiding a known poison rhythm pattern shown in a variety of ways.",
 	"icons": [
 		{
 			"src": "/android-chrome-192x192.png",

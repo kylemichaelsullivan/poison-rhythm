@@ -1,6 +1,6 @@
 # Poison Rhythm
 
-A rhythm training game where you identify the hidden “poison” rhythm among randomly generated measures.
+A rhythm training game about avoiding a known “poison” rhythm pattern shown in a variety of ways (grid, notation and scroll highway).
 
 **Teachers:** see [`documentation/TEACHERS.md`](documentation/TEACHERS.md) for classroom start, modes and lesson arcs.
 
@@ -244,9 +244,9 @@ Details: [`documentation/TESTING.md`](documentation/TESTING.md).
 1. On load, a **round is already generated** (no empty “Click to Generate” step). Measures and poison appear immediately.
 2. Use the **difficulty slider** (1–5) to set complexity. Open the **i** help control for level details.
 3. Use the header **note subdivision** control (1/4, 1/8, 1/16) to set grid density for generation, display and playback.
-4. Note the **poison rhythm** in the Poison Rhythm section (hidden when poison mode is off or set to hidden).
+4. Note the **poison rhythm** in the Poison Rhythm section — this is the known pattern to avoid (hidden during playback when set to hidden, or off in Bucket Drumming).
 5. Click **New (+)** for a fresh poison and measures, or **Reuse** to keep the same poison and regenerate measures.
-6. Use **Prev/Next** to step through measures and find which one matches the poison. On the first measure, the left control starts Play after a short cancelable countdown (click again, click outside or Escape to cancel). On the last measure, the right control offers **New** (+), **Reuse** (same poison, new measures) or **Play**.
+6. Use **Prev/Next** to step through measures, playing every measure except the poison rhythm. On the first measure, the left control starts Play after a short cancelable countdown (click again, click outside or Escape to cancel). On the last measure, the right control offers **New** (+), **Reuse** (same poison, new measures) or **Play**.
 7. Use **Play** to hear measures (optional count-in shows beat numbers on the Play control and fades the live measure). With **Preview Before** enabled (Measures preview toggle or Settings → Mode), the current measure plays once as a demo (Listening — dashed primary shell and Secondary notes), then again as the student pass (Playing — secondary glow shell and Dominant notes). Mute **Playback** from the Measures Volume menu to silence the student pass.
 8. Open the footer **metronome** to set tempo or tap tempo.
 9. Open the footer **Settings** for theme, colors, sound (including tempo), complexity, play/display mode, poison visibility and practice features (show next measure, demo pass). Play Mode + Difficulty are in the title **About** modal (header brand title or Mode icon) and under Settings → Mode. Other main-page shortcuts remain: Poison **Display Mode** badge, header ShowNotes, footer metronome.
